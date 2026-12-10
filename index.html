@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Vision Board 2027</title>
+<link rel="stylesheet" href="style.css">
+<script src="jquery.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<main>
+<header class="card intro"><div class="eyebrow">DREAM • PLAN • ACHIEVE</div><h1>My Vision Board 2027</h1><p>Imagine the year ahead. Share your dreams, goals and the small steps that will help you grow.</p><p class="required">* Indicates required question</p></header>
+<form action="process.php" method="post" id="visionForm">
+<section class="card"><label for="name">1. What should we call you? <span>*</span></label><input id="name" name="name" placeholder="Your name or nickname" maxlength="80" required></section>
+<section class="card"><label for="words">2. Describe your dream year in three words. <span>*</span></label><input id="words" name="words" placeholder="Your answer" maxlength="120" required></section>
+<fieldset class="card"><legend>3. What areas would you like to focus on? <span>*</span></legend><div class="choices">
+<label><input type="checkbox" name="focus[]" value="Education & Career"> Education &amp; Career</label>
+<label><input type="checkbox" name="focus[]" value="Health & Wellbeing"> Health &amp; Wellbeing</label>
+<label><input type="checkbox" name="focus[]" value="Creativity & Hobbies"> Creativity &amp; Hobbies</label>
+<label><input type="checkbox" name="focus[]" value="Friends & Family"> Friends &amp; Family</label>
+<label><input type="checkbox" name="focus[]" value="Travel & Experiences"> Travel &amp; Experiences</label>
+<label><input type="checkbox" name="focus[]" value="Personal Growth"> Personal Growth</label></div><p id="focusError" class="required" role="alert" hidden>Please select at least one focus area.</p></fieldset>
+<section class="card"><label for="goal">4. What is your biggest goal for 2027? <span>*</span></label><textarea id="goal" name="goal" rows="3" maxlength="800" required placeholder="Your answer"></textarea></section>
+<section class="card"><label for="skill">5. What new skill would you like to learn?</label><input id="skill" name="skill" maxlength="200" placeholder="Your answer"></section>
+<section class="card"><label for="habit">6. What positive habit would you like to develop? <span>*</span></label><textarea id="habit" name="habit" maxlength="500" rows="2" required placeholder="Your answer"></textarea></section>
+<section class="card"><label for="experience">7. What experience are you looking forward to?</label><input id="experience" name="experience" maxlength="200" placeholder="Your answer"></section>
+<fieldset class="card"><legend>8. Choose your affirmation. <span>*</span></legend><div class="choices">
+<label><input type="radio" name="affirmation" value="Progress, not perfection." required> Progress, not perfection.</label>
+<label><input type="radio" name="affirmation" value="Small steps create big changes."> Small steps create big changes.</label>
+<label><input type="radio" name="affirmation" value="I am capable of learning and growing."> I am capable of learning and growing.</label>
+<label><input type="radio" name="affirmation" value="I can start again whenever I need to."> I can start again whenever I need to.</label></div></fieldset>
+<section class="card"><label for="message">9. Write a message to your future self.</label><textarea id="message" name="message" maxlength="800" rows="3" placeholder="Dear future me..."></textarea></section>
+<div class="actions"><button type="submit">Submit</button><button type="reset" class="plain">Clear form</button></div>
+</form><footer>Vision Board 2027 • Web Development Lab Project</footer>
+</main></body></html>

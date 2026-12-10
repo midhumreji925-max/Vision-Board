@@ -1,38 +1,15 @@
-VISION BOARD — WEB DEVELOPMENT PROGRAMMING ASSIGNMENT
+VISION BOARD 2027 - WEB DEVELOPMENT LAB
+A single Google Forms-inspired questionnaire with PHP response display.
 
-A Google Forms-inspired online application built with HTML, CSS,
-JavaScript, jQuery and PHP. It generates a formatted personal vision
-board after successful submission, with a print/save PDF option.
-No database or internet connection is necessary for local execution.
+HOST ON INFINITYFREE (no local PHP needed)
+1. Extract the ZIP. Log into InfinityFree and open your hosting account's File Manager.
+2. Open htdocs. Upload index.html, process.php, style.css, script.js, jquery.min.js directly inside htdocs (not inside another folder). Use a new hosting account or back up existing website files before replacing anything.
+3. Visit https://YOUR-ASSIGNED-DOMAIN/index.html using the domain shown in your hosting account.
+4. Fill the form, select at least one focus area and an affirmation, then click Submit. The formatted answers appear in process.php. Print / Save as PDF is optional.
+5. The page process.php is a POST handler: opening it directly redirects to the form. Share the index.html link, not process.php.
 
-RUN IN VS CODE (Windows)
-1. Extract the ZIP. Open the VisionBoard folder in VS Code.
-2. Open Terminal > New Terminal. Make sure you are in VisionBoard.
-3. Run: php -S localhost:8082
-4. Open http://localhost:8082 in your browser.
-5. Fill in the required questions and click Create my vision board.
-6. Use Print / Save as PDF on the result page if needed.
-7. To stop the local server, press Ctrl+C in the terminal.
-If php is not recognized, confirm PHP is installed and restart VS Code.
-If the port is busy, choose another port, e.g. 8083, in both places.
+LOCAL TEST (only if PHP is allowed on your device)
+Open the folder in VS Code. Run php -S localhost:8082 and visit http://localhost:8082/index.html.
+Do not disable device security to run PHP.
 
-HOST ON INFINITYFREE (PHP hosting)
-Create or use an existing hosting account with parent/guardian support
-if required by the service. Open the website's file manager, go to its
-public document root (normally htdocs), and upload index.php, submit.php,
-style.css, script.js and jquery.min.js together. If you have another
-website, use a separate subfolder to avoid overwriting existing files.
-Open your assigned website URL (and subfolder, if used), fill the form,
-and verify that the result page and print button work. The cloud URL
-must come from your actual hosting account. This ZIP is not deployed.
-GitHub Pages alone cannot execute PHP.
-
-FILES
-index.php — HTML form
-submit.php — PHP validation and formatted output
-style.css — responsive design, themes and print styling
-script.js — jQuery validation and completion progress
-jquery.min.js — local jQuery library (MIT license notice in file)
-
-Privacy: no database, registration account, or application-side storage.
-Do not enter sensitive personal details. The hosting provider may log requests.
+Technologies: HTML form, CSS styling, JavaScript reset confirmation and print, jQuery validation, PHP input validation and response rendering. No database or login; responses are displayed only for the submitting browser and not saved by this application. Use fictional or non-sensitive sample answers when demonstrating a public deployment.

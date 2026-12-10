@@ -1,25 +1,17 @@
-$(function(){
-    function progress(){
-        const fields = ['#name','#year','#goal','#habit','#quote'];
-        let done = fields.filter(id => $(id).val().trim() !== '').length;
-        if ($('input[name="focus[]"]:checked').length) done++;
-        if ($('input[name="theme"]:checked').length) done++;
-        const percent = Math.round(done / 7 * 100);
-        $('#bar').css('width', percent + '%');
-        $('.progress').attr('aria-valuenow', percent);
-        $('#progressText').text(percent + '% of required questions complete');
+// jQuery validates focus areas; JavaScript handles the clear confirmation.
+$(function () {
+  $('#visionForm').on('submit', function (event) {
+    if (!$('input[name="focus[]"]:checked').length) {
+      event.preventDefault();
+      $('#focusError').prop('hidden', false);
+      $('input[name="focus[]"]').first().trigger('focus');
     }
-    $('#visionForm').on('input change', function(){
-        if ($('input[name="focus[]"]:checked').length) $('#focusError').prop('hidden', true);
-        progress();
-    }).on('submit', function(e){
-        if (!$('input[name="focus[]"]:checked').length){
-            e.preventDefault();
-            $('#focusError').prop('hidden', false);
-            $('input[name="focus[]"]').first().trigger('focus');
-        }
-    }).on('reset', function(){
-        setTimeout(function(){ $('#focusError').prop('hidden', true); progress(); }, 0);
-    });
-    progress();
+  });
+  $('input[name="focus[]"]').on('change', function () {
+    if ($('input[name="focus[]"]:checked').length) $('#focusError').prop('hidden', true);
+  });
+  document.getElementById('visionForm').addEventListener('reset', function (event) {
+    if (!window.confirm('Clear all your answers?')) event.preventDefault();
+    else $('#focusError').prop('hidden', true);
+  });
 });
